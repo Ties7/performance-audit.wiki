@@ -28,3 +28,12 @@ Verder worden er ook dingen over de toegankelijkheid, praktische tips en SEO gez
 Het enige verschil is dat tussen desktop en mobile echt wel een verschil zit tussen het percentage wat je ook bij de lighthouse test zag. Op mobile is het 75% en op desktop 84%. Dit heeft simpelweg te maken met die grote image die op telefoon langer duurt om in te laden, omdat een telefoon minder snel is.
 
 ## WebPageTest
+### Waterfall
+![image](https://github.com/user-attachments/assets/a130dea0-989e-4abb-9246-84d70e0c9e55)
+5. Dit gaat weer over dezelfde header image als die we hiervoor al gezien hadden.
+
+7. Dit gaat over iets uit de JavaScript. Het is een 500 foutcode dus het heeft waarschijnlijk iets te maken met dat iets in de js niet bestaat maar wel gevraagd word. Alleen wat dan echt de fout is kan ik niet achter komen.
+
+10. Hier gaat het over een font. Het probleem waarom het langer duurt om te laden is, omdat de font in een groot formaat staat. Het staat namelijk als .woff. Hier kan beter .ttf voor gebruikt worden om te zorgen dat het sneller gaat.
+
+11. Dit gaat over een icon. Het is weer een 500 foutcode dus het heeft waarschijnlijk iets te maken met dat het niet bestaat. Zover ik weet word dat ook inderdaad niet op de website gebruikt. Ergens word de icon dus opgevraagd om getoond te worden, maar omdat hij niet bestaat lukt dat dan ook niet.
